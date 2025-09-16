@@ -1,0 +1,27 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: RecipeParams
+  Id: g=ec56b49c59e7f5615bb688772b53c007
+  Type: BaseObjectType
+  Children:
+  - Name: Full1
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Full2
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: RecipeName
+  Id: g=64f8d5ef2f32fc09578c1ff9c39de1e5
+  Type: BaseDataVariableType
+  DataType: String
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../NetLogic/RecipeController/RecipeName"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
